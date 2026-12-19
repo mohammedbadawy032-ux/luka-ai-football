@@ -1,0 +1,28 @@
+{
+  "name": "Luka AI - شات بوت كرة القدم",
+  "short_name": "Luka AI",
+  "description": "شات بوت متخصص في كرة القدم مع حفظ تلقائي للأسئلة الجديدة في قاعدة البيانات.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#060b19",
+  "theme_color": "#0f172a",
+  "categories": ["sports", "entertainment", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
